@@ -1,0 +1,100 @@
+# keymap-drawer 設定（torabo-tsuki LP / JIS 入力ソース前提）
+#
+# ZMK のキー名は US 配列の名前。接続先 OS の入力ソースを日本語（JIS）にしたとき
+# 実際に出る文字を大きく、ZMK 上のキー名を小さく表示する。
+parse_config:
+  preprocess: true
+  trans_legend: {t: "▽", type: trans}
+  zmk_keycode_map:
+    LANGUAGE_1: かな
+    LANG1: かな
+    LANGUAGE_2: 英数
+    LANG2: 英数
+    LSHFT: Shift
+    RSHFT: Shift
+    LEFT_SHIFT: Shift
+    RIGHT_SHIFT: Shift
+    RSHIFT: Shift
+    LCTRL: Ctrl
+    RCTRL: Ctrl
+    LALT: Alt/Opt
+    RALT: Alt/Opt
+    LGUI: Win/Cmd
+    RGUI: Win/Cmd
+    COMMA: ","
+    DOT: "."
+    BSPC: BS
+    SPACE: Space
+    RET: Enter
+    ENTER: Enter
+    CAPS: CapsLock
+    DEL: Del
+    DELETE: Del
+    ESCAPE: ESC
+    PG_UP: PgUp
+    PAGE_DOWN: PgDn
+    UP_ARROW: "↑"
+    DOWN: "↓"
+    LEFT: "←"
+    RIGHT: "→"
+  raw_binding_map:
+    # Layer 0
+    "&kp SEMI": {t: ";", s: "SEMI"}
+    "&kp SQT": {t: ":", s: "SQT"}
+    "&mkp LCLK": {t: "左クリック", s: "mkp"}
+    "&mkp RCLK": {t: "右クリック", s: "mkp"}
+    # Layer 2（記号）
+    "&kp LS(NUMBER_1)": {t: "!", s: "Sft+1"}
+    "&kp LS(NUMBER_2)": {t: "\"", s: "Sft+2"}
+    "&kp LS(N3)": {t: "#", s: "Sft+3"}
+    "&kp LS(N4)": {t: "$", s: "Sft+4"}
+    "&kp LS(N5)": {t: "%", s: "Sft+5"}
+    "&kp LS(N6)": {t: "&", s: "Sft+6"}
+    "&kp LS(N7)": {t: "'", s: "Sft+7"}
+    "&kp LS(N8)": {t: "(", s: "Sft+8"}
+    "&kp LS(N9)": {t: ")", s: "Sft+9"}
+    "&kp LS(N0)": {t: "(なし)", s: "Sft+0"}
+    "&kp LEFT_BRACE": {t: "`", s: "LEFT_BRACE"}
+    "&kp MINUS": {t: "-", s: "MINUS"}
+    "&kp EQUAL": {t: "^", s: "EQUAL"}
+    "&kp RIGHT_BRACE": {t: "{", s: "RIGHT_BRACE"}
+    "&kp COLON": {t: "+", s: "COLON"}
+    "&kp LS(MINUS)": {t: "=", s: "Sft+MINUS"}
+    "&kp LS(EQUAL)": {t: "~", s: "Sft+EQUAL"}
+    "&kp LEFT_BRACKET": {t: "@", s: "LEFT_BRACKET"}
+    "&kp RIGHT_BRACKET": {t: "[", s: "RIGHT_BRACKET"}
+    "&kp BACKSLASH": {t: "]", s: "BACKSLASH"}
+    # Layer 3
+    "&kp SINGLE_QUOTE": {t: ":", s: "SINGLE_QUOTE"}
+    "&kp DQT": {t: "*", s: "DQT"}
+    "&kp GRAVE": {t: "半角/全角", s: "GRAVE (Win)"}
+    "&kp TILDE": {t: "Sft+半/全", s: "TILDE (Win)"}
+    "&kp PIPE": {t: "}", s: "PIPE"}
+    "&out OUT_USB": {t: "USB出力", s: "out"}
+    "&out OUT_BLE": {t: "BLE出力", s: "out"}
+    "&bt BT_NXT": {t: "BT次へ", s: "bt"}
+    "&bt BT_CLR": {t: "BT全消去", s: "bt"}
+    # 親指（Layer 0）
+    "&lt 2 SPACE": {t: "Space", h: "L2"}
+    "&lt 3 ENTER": {t: "Enter", h: "L3"}
+    "&mt LEFT_SHIFT LANGUAGE_1": {t: "かな", h: "Shift"}
+    "&mt RSHIFT LANGUAGE_2": {t: "英数", h: "Shift"}
+    "&mt RIGHT_SHIFT FSLH": {t: "/", h: "Shift"}
+
+draw_config:
+  key_w: 64
+  key_h: 60
+  split_gap: 30
+  combo_w: 34
+  combo_h: 22
+  dark_mode: false
+  draw_key_sides: false
+  svg_extra_style: |
+    svg.keymap {
+      font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", "Noto Sans CJK JP", sans-serif;
+      font-size: 13px;
+    }
+    text.shifted { font-size: 9px; fill: #6b7280; }
+    text.hold { font-size: 10px; fill: #b45309; }
+    rect.trans { fill: #f8fafc; }
+    text.trans { fill: #cbd5e1; }

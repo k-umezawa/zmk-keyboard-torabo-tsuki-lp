@@ -1,0 +1,273 @@
+layers:
+  L0 基本:
+  - ESC
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  - '9'
+  - '0'
+  - BS
+  - TAB
+  - Q
+  - W
+  - E
+  - R
+  - T
+  - Y
+  - U
+  - I
+  - O
+  - P
+  - BS
+  - CapsLock
+  - A
+  - S
+  - D
+  - F
+  - G
+  - {t: 左クリック, s: mkp}
+  - {t: 右クリック, s: mkp}
+  - H
+  - J
+  - K
+  - L
+  - {t: ;, s: SEMI}
+  - {t: ':', s: SQT}
+  - Shift
+  - Z
+  - X
+  - C
+  - V
+  - B
+  - Space
+  - Enter
+  - N
+  - M
+  - ','
+  - .
+  - {t: /, h: Shift}
+  - Shift
+  - Ctrl
+  - Ctrl
+  - Win/Cmd
+  - Alt/Opt
+  - BS
+  - {t: Space, h: L2}
+  - {t: かな, h: Shift}
+  - {t: 英数, h: Shift}
+  - {t: Enter, h: L3}
+  - BS
+  - Alt/Opt
+  - Win/Cmd
+  - Ctrl
+  - Ctrl
+  L1 マウス:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: 右クリック, s: mkp}
+  - {t: 左クリック, s: mkp}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: 左クリック, s: mkp}
+  - {t: 右クリック, s: mkp}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  L2 数字・記号:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: '!', s: Sft+1}
+  - {t: '"', s: Sft+2}
+  - {t: '#', s: Sft+3}
+  - {t: $, s: Sft+4}
+  - {t: '%', s: Sft+5}
+  - {t: '&', s: Sft+6}
+  - {t: '''', s: Sft+7}
+  - {t: (, s: Sft+8}
+  - {t: ), s: Sft+9}
+  - {t: (なし), s: Sft+0}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: '`', s: LEFT_BRACE}
+  - {t: '-', s: MINUS}
+  - {t: ^, s: EQUAL}
+  - {t: '{', s: RIGHT_BRACE}
+  - {t: +, s: COLON}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '6'
+  - '7'
+  - '8'
+  - '9'
+  - '0'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: '=', s: Sft+MINUS}
+  - {t: '~', s: Sft+EQUAL}
+  - {t: '@', s: LEFT_BRACKET}
+  - {t: '[', s: RIGHT_BRACKET}
+  - {t: ']', s: BACKSLASH}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - TAB
+  - Del
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  L3 F・矢印:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - F1
+  - F2
+  - F3
+  - F4
+  - F5
+  - HOME
+  - PgUp
+  - PgDn
+  - END
+  - ESC
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - F6
+  - F7
+  - F8
+  - F9
+  - F10
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - ←
+  - ↓
+  - ↑
+  - →
+  - TAB
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - F11
+  - F12
+  - {t: USB出力, s: out}
+  - {t: BLE出力, s: out}
+  - {t: BT次へ, s: bt}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ':', s: SINGLE_QUOTE}
+  - {t: '*', s: DQT}
+  - {t: 半角/全角, s: GRAVE (Win)}
+  - {t: Sft+半/全, s: TILDE (Win)}
+  - {t: '}', s: PIPE}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - Del
+  - TAB
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+combos:
+- p: [28, 29]
+  k: {t: BT全消去, s: bt}
+  l: [L2 数字・記号]

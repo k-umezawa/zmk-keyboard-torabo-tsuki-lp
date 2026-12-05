@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>torabo-tsuki LP キーマップ</title>
+<style>
+  :root { color-scheme: light; }
+  body {
+    margin: 0;
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: #f1f5f9;
+    color: #0f172a;
+  }
+  header { padding: 16px 24px 8px; }
+  h1 { font-size: 18px; margin: 0 0 6px; }
+  .note { font-size: 13px; color: #475569; line-height: 1.6; margin: 0; }
+  .note b { color: #0f172a; }
+  .hold { color: #b45309; font-weight: bold; }
+  nav { display: flex; flex-wrap: wrap; gap: 6px; padding: 8px 24px; }
+  nav button {
+    font: inherit; font-size: 14px;
+    padding: 6px 14px; border: 1px solid #cbd5e1; border-radius: 6px;
+    background: #fff; color: #0f172a; cursor: pointer;
+  }
+  nav button[aria-selected="true"] { background: #0f172a; color: #fff; border-color: #0f172a; }
+  nav .reload { margin-left: auto; }
+  main { padding: 8px 24px 32px; }
+  .sheet { background: #fff; border-radius: 8px; padding: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  .sheet img { display: block; width: 100%; max-width: 1100px; height: auto; margin: 0 auto; }
+</style>
+</head>
+<body>
+<header>
+  <h1>torabo-tsuki LP（L サイズ・右トラックボール）現在のキーマップ</h1>
+  <p class="note">
+    大きい文字は <b>日本語キーボード（JIS）として実際に出る文字</b>、小さい灰色は ZMK 上のキー名です。
+    <span class="hold">橙色</span>は長押ししたときの動き、▽ は下のレイヤーのキーがそのまま効く場所です。
+    <code>config/keymap.keymap</code> を変えたら <code>./draw.sh</code> を実行して「再読み込み」を押してください。
+  </p>
+</header>
+<nav role="tablist">
+  <button role="tab" data-src="layer-0.svg" aria-selected="true">L0 基本</button>
+  <button role="tab" data-src="layer-1.svg">L1 マウス</button>
+  <button role="tab" data-src="layer-2.svg">L2 数字・記号</button>
+  <button role="tab" data-src="layer-3.svg">L3 F・矢印</button>
+  <button role="tab" data-src="keymap.svg">全レイヤー</button>
+  <button class="reload" type="button">再読み込み</button>
+</nav>
+<main>
+  <div class="sheet"><img id="view" alt="キーマップ" src="layer-0.svg"></div>
+</main>
+<script>
+  const view = document.getElementById("view");
+  const tabs = document.querySelectorAll('nav [role="tab"]');
+  let current = "layer-0.svg";
+  const show = (src) => {
+    current = src;
+    view.src = `${src}?t=${Date.now()}`;
+    tabs.forEach((t) => t.setAttribute("aria-selected", String(t.dataset.src === src)));
+  };
+  tabs.forEach((t) => t.addEventListener("click", () => show(t.dataset.src)));
+  document.querySelector(".reload").addEventListener("click", () => show(current));
+</script>
+</body>
+</html>
