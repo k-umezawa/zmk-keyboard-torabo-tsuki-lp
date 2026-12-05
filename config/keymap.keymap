@@ -3,12 +3,22 @@
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/outputs.h>
 #include <dt-bindings/zmk/pointing.h>
+#include <dt-bindings/zmk/input_transform.h>
+#include <input/processors.dtsi>
 
 #if defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
 #include <behaviors/hires_dial.dtsi>
 #endif
 
 / {
+    /* Auto mouse layer: excluded-positions are the click keys on layer_0 / layer_1. */
+    auto_mouse_layer: auto_mouse_layer {
+        compatible = "zmk,input-processor-temp-layer";
+        #input-processor-cells = <2>;
+        require-prior-idle-ms = <300>;
+        excluded-positions = <27 28 30 31 33 34>;
+    };
+
     combos {
         compatible = "zmk,combos";
 
@@ -102,3 +112,9 @@
     sensor-bindings = <&hires_dial_radial_controller 4 1>;
 };
 #endif
+
+/* Overrides the shield overlay; keep the XY transform identical to torabo_tsuki_lp_{left,right}.overlay. */
+&pointing_listener {
+    input-processors = <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>,
+                       <&auto_mouse_layer 1 1000>;
+};
