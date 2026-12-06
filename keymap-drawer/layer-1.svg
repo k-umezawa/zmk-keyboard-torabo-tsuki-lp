@@ -214,17 +214,17 @@ text.trans { fill: #cbd5e1; }
 </g>
 <g transform="translate(720, 98)" class="key keypos-19">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
-<text x="0" y="0" class="key tap">スクロール左</text>
+<text x="0" y="0" class="key tap">スクロール右</text>
 <text x="0" y="-26" class="key shifted">msc</text>
 </g>
 <g transform="translate(780, 90)" class="key keypos-20">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
-<text x="0" y="0" class="key tap">スクロール上</text>
+<text x="0" y="0" class="key tap">スクロール下</text>
 <text x="0" y="-26" class="key shifted">msc</text>
 </g>
 <g transform="translate(840, 105)" class="key keypos-21">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
-<text x="0" y="0" class="key tap">スクロール右</text>
+<text x="0" y="0" class="key tap">スクロール左</text>
 <text x="0" y="-26" class="key shifted">msc</text>
 </g>
 <g transform="translate(900, 126)" class="key trans keypos-22">
@@ -335,7 +335,7 @@ text.trans { fill: #cbd5e1; }
 </g>
 <g transform="translate(720, 218)" class="key keypos-47">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
-<text x="0" y="0" class="key tap">スクロール下</text>
+<text x="0" y="0" class="key tap">スクロール上</text>
 <text x="0" y="-26" class="key shifted">msc</text>
 </g>
 <g transform="translate(780, 210)" class="key trans keypos-48">
