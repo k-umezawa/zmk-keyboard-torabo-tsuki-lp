@@ -43,6 +43,11 @@ parse_config:
     "&kp SQT": {t: ":", s: "SQT"}
     "&mkp LCLK": {t: "左クリック", s: "mkp"}
     "&mkp RCLK": {t: "右クリック", s: "mkp"}
+    "&mkp MCLK": {t: "中クリック", s: "mkp"}
+    "&msc SCRL_UP": {t: "スクロール上", s: "msc"}
+    "&msc SCRL_DOWN": {t: "スクロール下", s: "msc"}
+    "&msc SCRL_LEFT": {t: "スクロール左", s: "msc"}
+    "&msc SCRL_RIGHT": {t: "スクロール右", s: "msc"}
     # Layer 2（記号）
     "&kp LS(NUMBER_1)": {t: "!", s: "Sft+1"}
     "&kp LS(NUMBER_2)": {t: "\"", s: "Sft+2"}

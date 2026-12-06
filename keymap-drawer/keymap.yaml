@@ -86,14 +86,14 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - {t: スクロール左, s: msc}
+  - {t: スクロール上, s: msc}
+  - {t: スクロール右, s: msc}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {t: 中クリック, s: mkp}
   - {t: 右クリック, s: mkp}
   - {t: 左クリック, s: mkp}
   - {t: ▽, type: trans}
@@ -102,6 +102,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: 左クリック, s: mkp}
   - {t: 右クリック, s: mkp}
+  - {t: 中クリック, s: mkp}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -113,8 +114,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {t: スクロール下, s: msc}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
