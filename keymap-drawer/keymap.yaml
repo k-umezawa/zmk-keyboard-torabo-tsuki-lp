@@ -101,8 +101,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: 左クリック, s: mkp}
-  - {t: 右クリック, s: mkp}
   - {t: 中クリック, s: mkp}
+  - {t: 右クリック, s: mkp}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}

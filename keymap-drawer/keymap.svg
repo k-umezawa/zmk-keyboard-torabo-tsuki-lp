@@ -559,12 +559,12 @@ text.trans { fill: #cbd5e1; }
 </g>
 <g transform="translate(780, 150)" class="key keypos-34">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
-<text x="0" y="0" class="key tap">右クリック</text>
+<text x="0" y="0" class="key tap">中クリック</text>
 <text x="0" y="-26" class="key shifted">mkp</text>
 </g>
 <g transform="translate(840, 165)" class="key keypos-35">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
-<text x="0" y="0" class="key tap">中クリック</text>
+<text x="0" y="0" class="key tap">右クリック</text>
 <text x="0" y="-26" class="key shifted">mkp</text>
 </g>
 <g transform="translate(900, 186)" class="key trans keypos-36">
