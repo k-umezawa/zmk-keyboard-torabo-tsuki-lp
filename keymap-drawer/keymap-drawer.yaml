@@ -44,6 +44,7 @@ parse_config:
     "&mkp LCLK": {t: "左クリック", s: "mkp"}
     "&mkp RCLK": {t: "右クリック", s: "mkp"}
     "&mkp MCLK": {t: "中クリック", s: "mkp"}
+    "&mo 4": {t: "ホイール", h: "押している間"}
     "&msc SCRL_UP": {t: "スクロール上", s: "msc"}
     "&msc SCRL_DOWN": {t: "スクロール下", s: "msc"}
     "&msc SCRL_LEFT": {t: "スクロール左", s: "msc"}

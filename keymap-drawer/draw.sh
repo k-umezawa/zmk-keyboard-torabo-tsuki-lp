@@ -29,7 +29,7 @@ trap 'rm -f "${TMP_LAYOUT}"' EXIT
 sed 's/physical_layout_l: physical_layout_2 {/physical_layout_l: physical_layout_2 {\
         compatible = "zmk,physical-layout";/' "${LAYOUTS}" > "${TMP_LAYOUT}"
 
-LAYER_NAMES=("L0 基本" "L1 マウス" "L2 数字・記号" "L3 F・矢印")
+LAYER_NAMES=("L0 基本" "L1 マウス" "L2 数字・記号" "L3 F・矢印" "L4 スクロール")
 
 keymap_cmd -c "${CONFIG}" parse -z "${KEYMAP}" \
     -l "${LAYER_NAMES[@]}" \

@@ -289,9 +289,10 @@ text.trans { fill: #cbd5e1; }
 <text x="0" y="0" class="key tap">右クリック</text>
 <text x="0" y="-26" class="key shifted">mkp</text>
 </g>
-<g transform="translate(900, 186)" class="key trans keypos-36">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(900, 186)" class="key keypos-36">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
+<text x="0" y="0" class="key tap">ホイール</text>
+<text x="0" y="26" class="key hold">押している間</text>
 </g>
 <g transform="translate(960, 186)" class="key trans keypos-37">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key trans"/>

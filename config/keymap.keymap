@@ -16,7 +16,7 @@
         compatible = "zmk,input-processor-temp-layer";
         #input-processor-cells = <2>;
         require-prior-idle-ms = <300>;
-        excluded-positions = <19 20 21 26 27 28 30 31 33 34 35 48>;
+        excluded-positions = <19 20 21 26 27 28 30 31 33 34 35 36 48>;
     };
 
     combos {
@@ -51,7 +51,7 @@
             bindings = <
 &trans  &trans  &trans  &trans     &trans     &trans                  &trans  &trans     &trans     &trans  &trans  &trans
 &trans  &trans  &trans  &trans     &trans     &trans                  &trans  &msc SCRL_RIGHT  &msc SCRL_DOWN  &msc SCRL_LEFT  &trans  &trans
-&trans  &trans  &mkp MCLK  &mkp RCLK  &mkp LCLK  &trans  &trans  &trans  &trans  &mkp LCLK  &mkp MCLK  &mkp RCLK  &trans  &trans
+&trans  &trans  &mkp MCLK  &mkp RCLK  &mkp LCLK  &trans  &trans  &trans  &trans  &mkp LCLK  &mkp MCLK  &mkp RCLK  &mo 4  &trans
 &trans  &trans  &trans  &trans     &trans     &trans  &trans  &trans  &trans  &trans  &msc SCRL_UP  &trans  &trans  &trans
 #if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
 &msc SCRL_UP &msc SCRL_DOWN &msc SCRL_LEFT &msc SCRL_RIGHT &mkp MCLK
@@ -91,6 +91,21 @@
 #endif
             >;
         };
+
+        layer_4 {
+            bindings = <
+&trans  &trans  &trans  &trans     &trans     &trans                  &trans  &trans     &trans     &trans  &trans  &trans
+&trans  &trans  &trans  &trans     &trans     &trans                  &trans  &trans     &trans     &trans  &trans  &trans
+&trans  &trans  &trans  &trans     &trans     &trans  &trans  &trans  &trans  &trans     &trans     &trans  &trans  &trans
+&trans  &trans  &trans  &trans     &trans     &trans  &trans  &trans  &trans  &trans     &trans     &trans  &trans  &trans
+&trans  &trans  &trans  &trans     &trans     &trans  &trans  &trans  &trans  &trans     &trans     &trans  &trans  &trans
+#if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
+&trans &trans &trans &trans &trans
+#elif defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
+&trans
+#endif
+            >;
+        };
     };
 };
 
@@ -111,10 +126,24 @@
     /* Quarter-speed Radial Controller motion: output/input = 1/4. */
     sensor-bindings = <&hires_dial_radial_controller 4 1>;
 };
+
+&{/keymap/layer_4} {
+    sensor-bindings = <&hires_dial_scroll 1 1>;
+};
 #endif
 
-/* Overrides the shield overlay; keep the XY transform identical to torabo_tsuki_lp_{left,right}.overlay. */
+/* Overrides the shield overlay. Base processors stay the cursor transform plus auto mouse.
+ * scroller is listed first so it wins while layer 4 is held.
+ */
 &pointing_listener {
     input-processors = <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>,
                        <&auto_mouse_layer 1 1000>;
+
+    scroller {
+        layers = <4>;
+        input-processors = <&zip_xy_transform INPUT_TRANSFORM_X_INVERT>,
+                           <&auto_mouse_layer 1 1000>,
+                           <&zip_xy_scaler 1 16>,
+                           <&zip_xy_to_scroll_mapper>;
+    };
 };
